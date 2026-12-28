@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; frame-src http://127.0.0.1:8766; img-src 'self' data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>on-board Task 003 — Draw.io embed load/save</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 12px; }
+    #drawio-frame { border: 1px solid #888; width: 100%; max-width: 1280px; height: 680px; }
+    #log { white-space: pre-wrap; word-break: break-all; border: 1px solid #aaa; padding: 8px; max-height: 360px; overflow: auto; font-size: 12px; }
+    button { margin-right: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Task 003: Draw.io embed load/save</h1>
+  <p id="status" role="status">Starting host page…</p>
+  <p id="endpoints"></p>
+  <div>
+    <button type="button" id="request-save">Request save (invokeAction save)</button>
+    <button type="button" id="copy-log">Copy log</button>
+    <button type="button" id="clear-log">Clear log</button>
+    <span id="log-status"></span>
+  </div>
+  <iframe id="drawio-frame" title="Draw.io embed editor" src="about:blank"></iframe>
+  <h2>Message log (persisted in sessionStorage across reloads)</h2>
+  <pre id="log"></pre>
+  <script src="/host.js"></script>
+</body>
+</html>
