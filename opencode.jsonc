@@ -5,8 +5,10 @@
     { "action": "external_directory", "resource": "*", "effect": "ask" },
     { "action": "shell", "resource": "*", "effect": "ask" },
     { "action": "shell", "resource": "git status *", "effect": "allow" },
-    { "action": "shell", "resource": "git push *", "effect": "deny" },
+    { "action": "shell", "resource": "git push*", "effect": "deny" },
     { "action": "shell", "resource": "gh *", "effect": "deny" },
-    { "action": "shell", "resource": "sudo *", "effect": "deny" }
+    { "action": "shell", "resource": "sudo *", "effect": "deny" },
+    { "action": "webfetch", "resource": "*", "effect": "ask" },
+    { "action": "websearch", "resource": "*", "effect": "ask" }
   ]
 }

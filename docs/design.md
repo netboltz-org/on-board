@@ -415,7 +415,7 @@ Why so strict? Two edits can look unrelated in XML and still produce nonsense, s
 | Edits campus design | Edits hospital design | Combined automatically |
 | Adds a board | Adds a different board | Combined automatically |
 | Edits campus design | Edits campus design | Conflict, a person chooses |
-| Creates `uml/users` | Creates `uml/users` | Conflict, offer to keep both under two names |
+| Creates a board at `uml/users` | Creates a board at `uml/users` | Conflict, offer to keep both under two names |
 | Moves a board | Edits the same board | Must be tested, the goal is to carry the edit to the new place |
 | Deletes a board | Edits the same board | Conflict, a person chooses |
 
